@@ -19,7 +19,8 @@
       "infoPlist": {
         "NSCameraUsageDescription": "G7X app needs camera access to capture and enhance photos.",
         "NSPhotoLibraryUsageDescription": "G7X app needs photo library access to save enhanced photos.",
-        "NSPhotoLibraryAddUsageDescription": "G7X app needs permission to save enhanced photos to your library."
+        "NSPhotoLibraryAddUsageDescription": "G7X app needs permission to save enhanced photos to your library.",
+        "ITSAppUsesNonExemptEncryption": false
       },
       "bundleIdentifier": "com.g7xapp.camera"
     },
