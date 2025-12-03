@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "G7X",
+    "slug": "g7x-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "G7X app needs camera access to capture and enhance photos.",
+        "NSPhotoLibraryUsageDescription": "G7X app needs photo library access to save enhanced photos.",
+        "NSPhotoLibraryAddUsageDescription": "G7X app needs permission to save enhanced photos to your library."
+      },
+      "bundleIdentifier": "com.g7xapp.camera"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#000000"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_MEDIA_LOCATION"
+      ],
+      "package": "com.g7xapp.camera"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow G7X to access your camera for capturing photos.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow G7X to save enhanced photos to your library.",
+          "savePhotosPermission": "Allow G7X to save enhanced photos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "22320b28-7395-4e73-a71c-80feb44df1b4"
+      }
+    }
+  }
+}
